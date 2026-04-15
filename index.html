@@ -319,14 +319,15 @@
     <p class="hero-subtitle">
       5 years defending enterprise infrastructure across SOC operations, SIEM engineering, privileged access management, and cloud security — with hands-on experience in Splunk, QRadar, CyberArk, Azure, and AWS.
     </p>
-    <div class="hero-location">📍 Glenview, IL &nbsp;·&nbsp; Open to Security Engineer, SOC Engineer &amp; Cloud Security roles</div>
+    <div class="hero-location">📍 Des Plaines, IL &nbsp;·&nbsp; Targeting <strong style="color:var(--terracotta)">Security Engineer &amp; Cloud Security Engineer</strong> &nbsp;·&nbsp; Open to all Cybersecurity roles</div>
     <div class="hero-buttons">
       <a href="#experience" class="btn btn-primary">View Experience</a>
       <a href="#contact" class="btn btn-outline">Get in Touch</a>
     </div>
     <div class="hero-badges">
       <div class="hero-badge badge-green">Open to full-time &amp; contract-to-hire</div>
-      <div class="hero-badge badge-amber">🎓 M.S. in Progress — Elmhurst University</div>
+      <div class="hero-badge badge-amber">🎯 Target: Security Engineer · Cloud Security Engineer</div>
+      <div class="hero-badge" style="background:rgba(122,158,126,0.1);border:1px solid rgba(122,158,126,0.25);color:var(--sage)">🎓 M.S. in Progress — Elmhurst University</div>
     </div>
   </div>
 </section>
@@ -339,7 +340,7 @@
       <h2>Security is where engineering meets vigilance.</h2>
       <div class="divider"></div>
       <p>
-        I'm a Cybersecurity Engineer with 5 years of progressive enterprise experience spanning Security Operations, SIEM engineering, Privileged Access Management, vulnerability lifecycle management, and cloud security.
+        I'm a Cybersecurity Engineer &amp; Analyst with 5 years of progressive enterprise experience spanning Security Operations, SIEM engineering, Privileged Access Management, vulnerability lifecycle management, and cloud security.
       </p>
       <p>
         I've delivered measurable outcomes — a ~30% reduction in SIEM false-positive alert noise at UCO Bank, a full CyberArk PAM deployment governing 60+ privileged accounts at Unichem Laboratories, and end-to-end remediation management for 200+ CVEs. Currently at Motorola Solutions, I monitor 500+ enterprise assets daily and build detection logic mapped to MITRE ATT&amp;CK.
@@ -375,7 +376,9 @@
           <li><span class="cert-icon">🔑</span> CyberArk Trustee</li>
           <li><span class="cert-icon">🔒</span> CompTIA Security+</li>
           <li><span class="cert-icon">☁️</span> CompTIA Cloud+</li>
-          <li><span class="cert-icon">🌐</span> Google Cloud Security (GCP) <span class="cert-in-progress">In Progress</span></li>
+          <li><span class="cert-icon">🌐</span> Google Cloud Security Engineer (GCP)</li>
+          <li><span class="cert-icon">🔐</span> Google Cybersecurity</li>
+          <li><span class="cert-icon">🤖</span> CompTIA SecAI+ <span class="cert-in-progress">In Progress</span></li>
         </ul>
       </div>
     </div>
@@ -625,7 +628,7 @@
   <h2>Get in Touch</h2>
   <div class="divider" style="background:var(--amber); margin:1rem auto 1.5rem;"></div>
   <p class="section-desc">
-    Open to Security Engineer, SOC Engineer, and Cloud Security roles — full-time and contract-to-hire. Let's talk.
+    Primarily targeting <strong>Security Engineer</strong> and <strong>Cloud Security Engineer</strong> roles — and open to all cybersecurity opportunities including SOC Engineer, Security Analyst, and Cloud Security Analyst. Full-time and contract-to-hire. Based in Des Plaines, IL.
   </p>
   <div class="contact-links">
     <a href="mailto:chandulalguguloth76@gmail.com" class="contact-link">
@@ -637,11 +640,14 @@
     <a href="https://linkedin.com/in/chandulal-guguloth" target="_blank" class="contact-link">
       💼 LinkedIn
     </a>
+    <a href="https://github.com/chandu200035-lgtm" target="_blank" class="contact-link">
+      🐙 GitHub
+    </a>
   </div>
 </section>
 
 <footer>
-  <p>© 2026 Chandulal Guguloth · Cybersecurity Engineer · Glenview, IL</p>
+  <p>© 2026 Chandulal Guguloth · Cybersecurity Engineer · Des Plaines, IL</p>
 </footer>
 
 
@@ -657,10 +663,10 @@
       pointer-events: none;
       transition: opacity 0.3s ease;
       opacity: 0;
-      background: radial-gradient(600px circle at var(--mx, 50%) var(--my, 50%),
-        rgba(212, 147, 90, 0.07) 0%,
-        rgba(192, 97, 75, 0.04) 30%,
-        transparent 70%
+      background: radial-gradient(180px circle at var(--mx, 50%) var(--my, 50%),
+        rgba(212, 147, 90, 0.10) 0%,
+        rgba(192, 97, 75, 0.04) 50%,
+        transparent 100%
       );
     `;
     document.body.appendChild(spotlight);
@@ -687,20 +693,19 @@
         const cardCX = rect.left + rect.width / 2;
         const cardCY = rect.top + rect.height / 2;
         const dist = Math.hypot(mouseX - cardCX, mouseY - cardCY);
-        const maxDist = 320;
+        const maxDist = 160;
 
         if (dist < maxDist) {
           const intensity = 1 - dist / maxDist;
-          // local cursor position within the card
           const lx = mouseX - rect.left;
           const ly = mouseY - rect.top;
-          card.style.background = `radial-gradient(320px circle at ${lx}px ${ly}px,
-            rgba(212, 147, 90, ${0.12 * intensity}),
-            rgba(192, 97, 75, ${0.05 * intensity}) 40%,
-            transparent 70%
+          card.style.background = `radial-gradient(180px circle at ${lx}px ${ly}px,
+            rgba(212, 147, 90, ${0.45 * intensity}),
+            rgba(192, 97, 75, ${0.18 * intensity}) 50%,
+            transparent 80%
           )`;
-          card.style.borderColor = `rgba(192, 97, 75, ${0.25 + 0.35 * intensity})`;
-          card.style.boxShadow = `0 4px 30px rgba(212, 147, 90, ${0.08 * intensity})`;
+          card.style.borderColor = `rgba(192, 97, 75, ${0.3 + 0.7 * intensity})`;
+          card.style.boxShadow = `0 0 24px rgba(212, 147, 90, ${0.35 * intensity}), inset 0 0 20px rgba(212, 147, 90, ${0.08 * intensity})`;
         } else {
           card.style.background = '';
           card.style.borderColor = '';
